@@ -1,0 +1,18 @@
+<h2>Student Registration</h2>
+
+<form [formGroup]="registerForm" (ngSubmit)="register()">
+  <input type="text" placeholder="Name" formControlName="name"><br><br>
+  <input type="email" placeholder="Email" formControlName="email"><br><br>
+  <input type="password" placeholder="Password" formControlName="password"><br><br>
+
+  <div>
+    <b>{{ captcha }}</b>
+    <button type="button" (click)="generateCaptcha()">Refresh</button>
+  </div>
+
+  <input type="text" [(ngModel)]="userCaptcha" name="captcha" placeholder="Enter Captcha"><br><br>
+
+  <button type="submit">Register</button>
+</form>
+
+<a routerLink="/login">Already have account? Login</a>

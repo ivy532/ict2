@@ -1,0 +1,26 @@
+<div class="auth-wrapper">
+  <div class="auth-card">
+    <h2>Login</h2>
+
+    <input type="email" [(ngModel)]="email" placeholder="Email" class="form-input">
+    <input type="password" [(ngModel)]="password" placeholder="Password" class="form-input">
+
+    <div class="captcha-box">
+      <span class="captcha">{{ captcha }}</span>
+      <button type="button" (click)="generateCaptcha()" class="refresh-btn">
+        ↻
+      </button>
+    </div>
+
+    <input type="text" [(ngModel)]="userCaptcha" placeholder="Enter Captcha" class="form-input">
+
+    <button (click)="login()" class="primary-btn">
+      Login
+    </button>
+
+    <p class="switch-text">
+      New User?
+      <a routerLink="/register">Create Account</a>
+    </p>
+  </div>
+</div>

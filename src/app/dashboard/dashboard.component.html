@@ -1,0 +1,16 @@
+<h2>Student Dashboard</h2>
+
+<div *ngIf="!editMode">
+  <p>Name: {{ student.name }}</p>
+  <p>Email: {{ student.email }}</p>
+
+  <button (click)="edit()">Edit</button>
+  <button (click)="delete()">Delete</button>
+</div>
+
+<div *ngIf="editMode">
+  <input [(ngModel)]="student.name"><br><br>
+  <input [(ngModel)]="student.email"><br><br>
+
+  <button (click)="update()">Save</button>
+</div>
